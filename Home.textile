@@ -8,4 +8,4 @@ Below is the small demo.
 
 You can see highlighting the sexps during evaluation in action.
 
-Here is the [[LongVersionOfTheDemo]]
+Here is the [[LongVersionOfTheDemo]].
