@@ -1,1 +1,11 @@
 Welcome to the eval-sexp-fu.el wiki!
+
+*eval-sexp-fu.el* is a tiny functionality enhcancements for evaluating sexps.
+
+Below is the small demo.
+
+!http://cloud.github.com/downloads/hchbaw/eval-sexp-fu.el/evalsexpfu-mini.gif!
+
+You can see highlighting the sexps during evaluation in action.
+
+Here is the [[LongVersionOfTheDemo]]
