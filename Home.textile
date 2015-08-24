@@ -1,6 +1,6 @@
 Welcome to the *eval-sexp-fu.el* wiki!
 
-Tiny functionality enhcancements for evaluating sexps.
+Tiny functionality enhancements for evaluating sexps.
 
 Below is the small demo.
 
