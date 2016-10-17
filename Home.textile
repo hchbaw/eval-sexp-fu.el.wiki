@@ -1,6 +1,5 @@
 Welcome to the *eval-sexp-fu.el* wiki!
-
-[![MELPA](https://melpa.org/packages/eval-sexp-fu-badge.svg)](https://melpa.org/#/eval-sexp-fu)
+<a href="https://melpa.org/#/eval-sexp-fu"><img alt="MELPA" src="https://melpa.org/packages/eval-sexp-fu-badge.svg"/></a>
 
 Tiny functionality enhancements for evaluating sexps.
 
