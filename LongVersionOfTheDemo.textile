@@ -1,3 +1,3 @@
 This is an *eval-sexp-fu.el* demo. (130 secs or so)
 
-!http://github.com/downloads/hchbaw/eval-sexp-fu.el/evalsexpfu.gif!
+!https://github.com/hchbaw/eval-sexp-fu.el/raw/blob/evalsexpfu.gif!
