@@ -5,7 +5,7 @@ Tiny functionality enhancements for evaluating sexps.
 
 Below is the small demo.
 
-!http://github.com/downloads/hchbaw/eval-sexp-fu.el/evalsexpfu-mini.gif!
+!https://github.com/hchbaw/eval-sexp-fu.el/raw/blob/evalsexpfu-mini.gif!
 
 You can see highlighting the sexps during evaluation in action.
 
